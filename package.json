@@ -1,16 +1,18 @@
 {
+  "name": "insurance-monorepo",
   "private": true,
+  "packageManager": "pnpm@10.12.4",
   "scripts": {
     "build": "turbo run build",
     "dev": "turbo run dev",
+    "dev:console": "turbo run dev --filter=console",
     "lint": "turbo run lint",
-    "format": "prettier --write \"**/*.{ts,tsx,md}\""
+    "typecheck": "turbo run typecheck",
+    "format": "prettier --write \"**/*.{ts,tsx,md,css,json}\""
   },
   "devDependencies": {
     "eslint": "^8.57.0",
     "prettier": "^3.2.5",
     "turbo": "^2.8.9"
-  },
-  "packageManager": "pnpm@8.15.6",
-  "name": "with-vite"
+  }
 }

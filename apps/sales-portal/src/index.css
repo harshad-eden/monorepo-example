@@ -1,0 +1,9 @@
+@import "tailwindcss";
+@import "@repo/theme/styles.css";
+@import "@repo/ui/styles.css";
+
+@source "../../../packages/ui/src";
+
+#root {
+  min-height: 100vh;
+}

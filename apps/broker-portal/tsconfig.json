@@ -1,0 +1,4 @@
+{
+  "extends": "@repo/typescript-config/react-vite.json",
+  "include": ["src"]
+}

@@ -1,6 +1,8 @@
 module.exports = {
   env: {
+    browser: true,
     node: true,
+    es2022: true,
   },
   parser: "@typescript-eslint/parser",
   extends: [
@@ -11,8 +13,9 @@ module.exports = {
   plugins: ["@typescript-eslint"],
   parserOptions: {
     sourceType: "module",
-    ecmaVersion: 2020,
+    ecmaVersion: "latest",
   },
+  ignorePatterns: ["dist", "node_modules"],
   rules: {
     "@typescript-eslint/no-non-null-assertion": "off",
   },
